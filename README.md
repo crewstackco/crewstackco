@@ -4,19 +4,19 @@ I'm the founder of [CrewStackCo](https://www.crewstackco.com?utm_source=github&u
 
 <p>
   <a href="https://www.linkedin.com/in/warigo-nganga-mba-2b02a35/"><img src="https://raw.githubusercontent.com/crewstackco/claude-github-skill-audit/main/assets/linkedin.svg" height="22" alt="LinkedIn"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/warigo-nganga-mba-2b02a35/"><b>Follow me on LinkedIn</b></a>
+  <a href="https://www.linkedin.com/in/warigo-nganga-mba-2b02a35/"><b>LinkedIn</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://warigonganga.substack.com/subscribe"><img src="https://raw.githubusercontent.com/crewstackco/claude-github-skill-audit/main/assets/substack.svg" height="22" alt="Substack"></a>&nbsp;
-  <a href="https://warigonganga.substack.com/subscribe"><b>Subscribe on Substack</b></a>
+  <a href="https://warigonganga.substack.com/subscribe"><b>Newsletter</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.linkedin.com/company/96959458/"><img src="https://raw.githubusercontent.com/crewstackco/claude-github-skill-audit/main/assets/linkedin.svg" height="22" alt="LinkedIn"></a>&nbsp;
-  <a href="https://www.linkedin.com/company/96959458/"><b>Follow CrewStackCo</b></a>
+  <a href="https://www.linkedin.com/company/96959458/"><b>CrewStackCo page</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.crewstackco.com?utm_source=github&utm_medium=profile"><img src="https://raw.githubusercontent.com/crewstackco/claude-github-skill-audit/main/assets/crewstack.png" height="22" alt="CrewStackCo"></a>&nbsp;
-  <a href="https://www.crewstackco.com?utm_source=github&utm_medium=profile"><b>crewstackco.com</b></a>
+  <a href="https://www.crewstackco.com?utm_source=github&utm_medium=profile"><b>Website</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.crewstackco.com/book?utm_source=github&utm_medium=profile"><img src="https://raw.githubusercontent.com/crewstackco/claude-github-skill-audit/main/assets/calendar.svg" height="22" alt="Book a call"></a>&nbsp;
-  <a href="https://www.crewstackco.com/book?utm_source=github&utm_medium=profile"><b>Book a free call</b></a>
+  <a href="https://www.crewstackco.com/book?utm_source=github&utm_medium=profile"><b>Book a call</b></a>
 </p>
 
 ## Free Claude skills
